@@ -27,7 +27,7 @@
 Далее нажимаем "Delete Partition" и подтверждаем, а уже после выделяем "Unallocated Space" нажимаем "Next" и запускается соответственно наш Windows ВМ.
 
 
-4: Для того чтобы избежать возможных ошибок мы переходим по ссылке https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso, скачиваем соответствующий драйвер.
+4: Для того чтобы избежать возможных ошибок мы переходим по ссылке https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/latest-virtio/virtio-win.iso?utm_source=chatgpt.com(если ссылка не работает пробуем открыть через другой браузер, в большинстве случаев работает в Safari), скачиваем соответствующий драйвер.
 
 
 Теперь заходим в настройки нашей ВМ и открываем вкладку Носители, ниже прикреплю скриншот:
